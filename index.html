@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#4b101d" />
+  <meta name="description" content="A royal wedding invitation. Join us to celebrate love, family and forever." />
+  <title>Our Wedding | A Royal Invitation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&family=Hind:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="sparkle-layer" aria-hidden="true"></div>
+  <button class="music-toggle" id="musicToggle" aria-label="Toggle background music">♫ <span>Music</span></button>
+  <audio id="weddingMusic" loop preload="none"><source src="assets/wedding-music.mp3" type="audio/mpeg"></audio>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="ornament ornament-top">❧ ❦ ❧</div>
+      <p class="eyebrow reveal">॥ श्री गणेशाय नमः ॥</p>
+      <p class="small-caps reveal">परिवार सहित सादर आमंत्रण</p>
+      <h1 class="couple-names reveal"><span id="heroBride">रोशनी</span><i>&</i><span id="heroGroom">विशाल</span></h1>
+      <p class="hero-subtitle reveal">आप सपरिवार सादर आमंत्रित हैं<br>शुभ विवाह समारोह में पधारकर वर-वधू को आशीर्वाद दें</p>
+      <div class="hero-date reveal"><span id="heroDate">18 February 2027</span><b>✦</b><span id="heroCity">Jaipur, Rajasthan</span></div>
+      <button class="gold-button reveal" id="openInvite">निमंत्रण खोलें <span>↓</span></button>
+      <div class="ornament ornament-bottom">✧ ❦ ✧</div>
+      <div class="scroll-note">आगे देखने के लिए नीचे स्क्रॉल करें</div>
+    </section>
+
+    <section class="intro section" id="invitation">
+      <div class="section-frame reveal">
+        <p class="eyebrow">With the blessings of our elders</p>
+        <h2>A Celebration of<br><em>Love & Togetherness</em></h2>
+        <div class="divider">✦ ❧ ✦</div>
+        <p class="hindi">सप्रेम आमंत्रण</p>
+        <p class="body-copy">Two hearts, two families, and one beautiful beginning. We would be delighted to have you with us as we celebrate our wedding and make memories to cherish forever.</p>
+        <p class="body-copy hindi-copy">दो दिलों और दो परिवारों के इस खूबसूरत मिलन के अवसर पर, आपकी उपस्थिति और आशीर्वाद हमारे लिए अनमोल होंगे।</p>
+        <p class="signature">With love, <span id="signatureNames">रोशनी & विशाल</span></p>
+      </div>
+    </section>
+
+    <section class="countdown section">
+      <p class="eyebrow reveal">The celebration begins in</p>
+      <h2 class="reveal">Counting <em>Every Moment</em></h2>
+      <div class="countdown-grid reveal" aria-live="polite">
+        <div><strong id="days">000</strong><span>Days</span></div><div><strong id="hours">00</strong><span>Hours</span></div><div><strong id="minutes">00</strong><span>Minutes</span></div><div><strong id="seconds">00</strong><span>Seconds</span></div>
+      </div>
+      <p class="countdown-note" id="countdownMessage">Until our forever begins ✨</p>
+    </section>
+
+    <section class="story section">
+      <p class="eyebrow reveal">A little glimpse of us</p><h2 class="reveal">The <em>Wedding Story</em></h2>
+      <div class="story-grid">
+        <article class="story-card reveal"><div class="photo-placeholder photo-image"><img src="assets/couple-2.jpg" alt="Bride and groom portrait"></div><h3 id="brideName">रोशनी</h3><p>Grace, warmth and a heart full of dreams.</p></article>
+        <div class="story-heart reveal">&</div>
+        <article class="story-card reveal"><div class="photo-placeholder groom-placeholder photo-image"><img src="assets/couple-4.jpg" alt="Bride and groom portrait"></div><h3 id="groomName">विशाल</h3><p>Kindness, laughter and a lifetime of promises.</p></article>
+      </div>
+      <p class="hint">विशाल और रोशनी की यादगार तस्वीरें ❤️</p>
+    </section>
+
+    <section class="events section" id="events">
+      <p class="eyebrow reveal">शुभ अवसर</p><h2 class="reveal">विवाह के <em>शुभ कार्यक्रम</em></h2>
+      <div class="event-list" id="eventList">
+        <article class="event-card reveal"><div class="event-icon">❀</div><div><p class="event-day">5 DECEMBER 2026 · शनिवार</p><h3>अखंड अष्टयाम</h3><p>24 घंटे का पावन आयोजन</p></div><span class="event-number">01</span></article>
+        <article class="event-card reveal"><div class="event-icon">✿</div><div><p class="event-day">7 DECEMBER 2026 · सोमवार</p><h3>शुभ तिलक</h3><p>तिलक समारोह के लिए स्थान नीचे दिया गया है।</p><a class="gold-button map-button" href="https://maps.google.com/maps?q=25.8593567%2C84.6556817&z=17&hl=en" target="_blank" rel="noopener">तिलक लोकेशन देखें ↗</a></div><span class="event-number">02</span></article>
+        <article class="event-card reveal"><div class="event-icon">❦</div><div><p class="event-day">9 DECEMBER 2026 · बुधवार</p><h3>कथा मटकोर</h3><p>शुभ विवाह की पारंपरिक रस्में</p></div><span class="event-number">03</span></article>
+        <article class="event-card reveal"><div class="event-icon">✧</div><div><p class="event-day">10 DECEMBER 2026 · गुरुवार</p><h3>शुभ विवाह</h3><p>आपकी उपस्थिति और आशीर्वाद की कामना है।</p></div><span class="event-number">04</span></article>
+      </div>
+    </section>
+
+    <section class="gallery section">
+      <p class="eyebrow reveal">Moments to remember</p><h2 class="reveal">Our <em>Gallery</em></h2>
+      <div class="gallery-grid reveal">
+        <div class="gallery-tile tile-one"><img src="assets/couple-1.jpg" alt="Couple together"></div><div class="gallery-tile tile-two"><img src="assets/couple-3.jpg" alt="Couple wedding moment"></div><div class="gallery-tile tile-three"><img src="assets/couple-4.jpg" alt="Couple portrait"></div>
+      </div>
+      <p class="hint">Add photos named gallery-1.jpg, gallery-2.jpg and gallery-3.jpg in assets.</p>
+    </section>
+
+    <section class="venue section" id="venue">
+      <p class="eyebrow reveal">शुभ तिलक समारोह</p><h2 class="reveal">तिलक का <em>स्थान</em></h2>
+      <div class="venue-card reveal"><div class="venue-emblem">⌖</div><h3 id="venueName">शुभ तिलक समारोह</h3><p id="venueAddress">तिलक समारोह का स्थान · Google Maps पर देखें</p><p class="venue-date" id="venueDate">7 दिसंबर 2026 · सोमवार</p><a class="gold-button map-button" id="mapLink" href="https://maps.google.com/maps?q=25.8593567%2C84.6556817&z=17&hl=en" target="_blank" rel="noopener">तिलक की लोकेशन देखें ↗</a></div>
+      <div class="venue-card reveal" style="margin-top:1.5rem"><div class="venue-emblem">♛</div><h3>बारात का गंतव्य</h3><p>शुभ विवाह · 10 दिसंबर 2026</p><p class="venue-date">बारात जहाँ पहुँचेगी</p><a class="gold-button map-button" href="https://maps.app.goo.gl/9MSUmnvEJ24Uxh5m8" target="_blank" rel="noopener">बारात की लोकेशन देखें ↗</a></div>
+    </section>
+
+    <section class="rsvp section" id="rsvp">
+      <p class="eyebrow reveal">We hope you can make it</p><h2 class="reveal">Kindly <em>Respond</em></h2>
+      <form class="rsvp-form reveal" id="rsvpForm">
+        <label>Your Name<input id="guestName" name="name" placeholder="Enter your name" required></label>
+        <label>Will you join us?<select id="attendance" name="attendance"><option value="Joyfully accepts">Joyfully accepts</option><option value="Regretfully declines">Regretfully declines</option></select></label>
+        <label>Number of Guests<input id="guestCount" name="guests" type="number" min="1" max="20" value="2" required></label>
+        <label>A message for the couple<textarea id="guestMessage" name="message" rows="3" placeholder="Write your wishes (optional)"></textarea></label>
+        <button class="gold-button" type="submit">Send RSVP via WhatsApp ↗</button>
+        <p class="form-note">Your RSVP will open WhatsApp with your response ready to send.</p>
+      </form>
+    </section>
+
+    <footer class="footer section"><div class="ornament">❧ ✦ ❧</div><p class="eyebrow">सप्रेम आमंत्रण</p><h2><span id="footerBride">रोशनी</span> <i>&</i> <span id="footerGroom">विशाल</span></h2><p>आपकी उपस्थिति हमारे लिए सौभाग्य होगी!</p><p class="footer-hindi">आपका इंतज़ार रहेगा ❤️</p><button class="share-button" id="shareButton">Share this Invitation ↗</button><small>सादर · <span id="footerYear">2027</span></small></footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
